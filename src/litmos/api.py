@@ -185,7 +185,8 @@ class API(object):
 
     @classmethod
     def remove_sub_resources(cls, resource, resource_id, sub_resource, attributes):
-        response = cls._perform_request(
+        """TODO: Implement this function"""
+        cls._perform_request(
             'DELETE',
             cls._base_url(
                 resource,
@@ -194,8 +195,5 @@ class API(object):
             ),
             json=attributes
         )
-
-        if response.text:
-            return cls._parse_response(response)
-
+    
         return True
