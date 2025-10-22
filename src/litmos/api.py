@@ -115,9 +115,10 @@ class API(object):
 
     @classmethod
     def get_children(cls, resource, resource_id):
+        """TODO: Implement this function"""
         response = cls._perform_request(
             'GET',
-            cls._base_url(resource, resource_id=resource_id, sub_resource=resource)
+            cls._base_url(resource, resource_id=resource_id)
         )
 
         return cls._parse_response(response)
